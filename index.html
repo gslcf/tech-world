@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="موقع تعريفي عن عالم التقنية وأهميتها في حياتنا.">
+  <title>عالم التقنية | TECH WORLD</title>
+  <style>
+    :root { --navy:#102a43; --blue:#2563eb; --light:#f3f7fc; --ink:#172b4d; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; font-family:Tahoma, Arial, sans-serif; color:var(--ink);
+      background:var(--light); line-height:1.8;
+    }
+    header {
+      background:linear-gradient(135deg,#102a43,#1d4e89);
+      color:white; padding:22px 18px 54px;
+    }
+    .nav, .hero, main, footer { max-width:900px; margin:auto; }
+    .nav { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+    .brand { font-size:20px; font-weight:bold; letter-spacing:.5px; }
+    .tag { font-size:12px; border:1px solid #8fb9e8; border-radius:30px; padding:4px 12px; }
+    .hero { padding-top:35px; }
+    h1 { font-size:clamp(29px,7vw,44px); line-height:1.3; margin:0 0 12px; }
+    .hero p { color:#e3efff; margin:0; max-width:620px; }
+    main { padding:0 18px 35px; }
+    .card {
+      background:white; border-radius:18px; padding:24px;
+      margin-top:-25px; box-shadow:0 12px 35px rgba(16,42,67,.09);
+    }
+    h2 { color:var(--navy); margin:0 0 10px; font-size:23px; }
+    .intro { margin:0 0 18px; color:#40536b; }
+    .photo {
+      display:block; width:100%; height:230px; object-fit:cover;
+      border-radius:14px; background:#dce8f5;
+    }
+    .link { display:inline-block; margin-top:17px; color:var(--blue); font-weight:bold; text-decoration:none; }
+    .link:hover { text-decoration:underline; }
+    .contact { margin-top:22px; padding-top:20px; border-top:1px solid #e5edf5; }
+    label { display:block; font-weight:bold; margin:12px 0 5px; }
+    input {
+      width:100%; padding:13px 14px; border:1px solid #cbd5e1;
+      border-radius:10px; font:inherit; background:#fff;
+    }
+    input:focus { outline:2px solid #93c5fd; border-color:var(--blue); }
+    button {
+      width:100%; margin-top:16px; padding:13px; border:0; border-radius:10px;
+      background:var(--blue); color:white; font:inherit; font-weight:bold; cursor:pointer;
+    }
+    button:hover { background:#1d4ed8; }
+    #message { color:#137547; font-weight:bold; min-height:28px; margin:10px 0 0; }
+    footer { text-align:center; color:#64748b; padding:0 18px 25px; font-size:13px; }
+    @media (min-width:650px) {
+      .photo { height:310px; }
+      .card { padding:32px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="brand">TECH WORLD</div>
+      <div class="tag">موقع تعريفي</div>
+    </div>
+    <div class="hero">
+      <h1>اكتشف عالم التقنية</h1>
+      <p>التقنية بوابة الإبداع والتطور، وهي جزء مهم من حياتنا اليومية ومستقبلنا.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>مرحباً بك في عالم التقنية</h2>
+      <p class="intro">
+        التقنية هي استخدام المعرفة والأدوات والابتكارات لحل المشكلات وتسهيل حياة الإنسان.
+        فهي تساعدنا على التعلم والتواصل وإنجاز الأعمال بسرعة وكفاءة، وتسهم في بناء مستقبل أفضل.
+      </p>
+
+      <img class="photo"
+        src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85"
+        alt="لوحة إلكترونية ومكونات تقنية">
+
+      <a class="link" href="https://www.nasa.gov/" target="_blank" rel="noopener noreferrer">
+        اضغط هنا لزيارة موقع ناسا والتعرّف على أحدث الاكتشافات
+      </a>
+
+      <section class="contact">
+        <h2>نموذج التواصل</h2>
+        <form id="contactForm">
+          <label for="name">الاسم</label>
+          <input id="name" name="name" type="text" placeholder="اكتب اسمك" required>
+
+          <label for="email">البريد الإلكتروني</label>
+          <input id="email" name="email" type="email" placeholder="example@email.com" required>
+
+          <button type="submit">إرسال</button>
+          <p id="message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <footer>جميع الحقوق محفوظة © 2026 | TECH WORLD</footer>
+
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      document.getElementById('message').textContent =
+        'شكراً لك! تم استلام بيانات النموذج للعرض التجريبي.';
+      this.reset();
+    });
+  </script>
+</body>
+</html>
